@@ -1,0 +1,30 @@
+{
+  "skill_name": "log",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "log: had a great call with the Notion team, lots of alignment on the integration plan",
+      "expected_output": "A timestamped log entry appended to today's daily note. The timestamp uses HH:MM 24-hour format.",
+      "files": [],
+      "assertions": [
+        "The entry is appended to today's daily note (not a new file)",
+        "The entry includes a timestamp in HH:MM format (24-hour, no seconds)",
+        "The entry text matches the input: 'had a great call with the Notion team, lots of alignment on the integration plan'",
+        "Existing content in today's note is not modified",
+        "The entry is placed at the correct location in the note (log section or end of file)"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "log this: interesting idea — what if the reasons file was auto-generated from past revision comments?",
+      "expected_output": "A timestamped log entry appended to today's daily note, preserving the idea text verbatim.",
+      "files": [],
+      "assertions": [
+        "The entry is appended to today's daily note",
+        "The timestamp uses HH:MM format (no AM/PM, no seconds)",
+        "The idea text is preserved accurately in the entry",
+        "Existing content in today's note is not modified"
+      ]
+    }
+  ]
+}

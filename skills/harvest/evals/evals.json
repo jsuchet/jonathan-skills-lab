@@ -1,0 +1,19 @@
+{
+  "skill_name": "harvest",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Run harvest",
+      "expected_output": "An end-of-day review extracted from today's daily note: fleeting notes captured, incomplete tasks identified, wins and concerns summarized.",
+      "files": [],
+      "assertions": [
+        "The skill reads today's daily note",
+        "Fleeting notes (unprocessed captures) are identified and listed",
+        "Incomplete tasks are listed separately from completed tasks",
+        "A Wins section is present (even if brief)",
+        "A Concerns or Open Loops section is present",
+        "The skill does not delete or overwrite any part of today's note"
+      ]
+    }
+  ]
+}

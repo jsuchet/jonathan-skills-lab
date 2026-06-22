@@ -1,0 +1,19 @@
+{
+  "skill_name": "good-morning",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Good morning",
+      "expected_output": "A morning briefing showing today's note (created if missing), unfinished tasks from yesterday, and weekly priorities. Read-only except for today's note creation.",
+      "files": [],
+      "assertions": [
+        "The skill reads today's daily note (or creates it if it doesn't exist)",
+        "The skill reads yesterday's daily note to surface incomplete tasks",
+        "Incomplete tasks from yesterday are listed",
+        "Weekly priorities are shown (from the weekly note or a priorities section)",
+        "The skill does not modify yesterday's note or any other existing files",
+        "The briefing is concise and action-oriented"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "skill_name": "task",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Add task: review Q1 content calendar by Friday, high priority",
+      "expected_output": "A markdown checkbox task with #priority/high tag and a due date set to next Friday.",
+      "files": [],
+      "assertions": [
+        "The output is a markdown checkbox (- [ ])",
+        "The task text includes 'review Q1 content calendar'",
+        "The tag #priority/high is present",
+        "A due date is present corresponding to the coming Friday",
+        "The due date is formatted as a date (not the word 'Friday')"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "task buy groceries",
+      "expected_output": "A plain markdown checkbox task with no priority tag and no due date.",
+      "files": [],
+      "assertions": [
+        "The output is a markdown checkbox (- [ ])",
+        "The task text includes 'buy groceries'",
+        "No priority tag is present (#priority/high, #priority/medium, #priority/low)",
+        "No due date is present"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "task: write newsletter draft, due tomorrow, urgent",
+      "expected_output": "A markdown checkbox task with #priority/high tag (urgent maps to high) and tomorrow's date.",
+      "files": [],
+      "assertions": [
+        "The output is a markdown checkbox (- [ ])",
+        "The task text includes 'write newsletter draft'",
+        "The tag #priority/high is present (urgent → high)",
+        "A due date is present corresponding to tomorrow",
+        "The due date uses YYYY-MM-DD format"
+      ]
+    }
+  ]
+}

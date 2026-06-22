@@ -1,0 +1,19 @@
+{
+  "skill_name": "weekly-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Run my weekly review.",
+      "expected_output": "A structured weekly review synthesized from all daily notes of the current week, with wins, losses/challenges, key insights, and open questions.",
+      "files": [],
+      "assertions": [
+        "The skill reads daily notes for the current week (not just today's note)",
+        "A Wins section is present with at least 1 item",
+        "A Challenges or Losses section is present",
+        "A Key Insights or Learnings section is present",
+        "The review is organized by theme, not by day",
+        "The skill does not write to any file unless explicitly instructed"
+      ]
+    }
+  ]
+}
